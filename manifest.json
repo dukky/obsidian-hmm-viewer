@@ -1,0 +1,10 @@
+{
+	"id": "hmm-viewer",
+	"name": "HMM Viewer",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Parse and view .hmm files (timestamped notes) directly in Obsidian",
+	"author": "hmmsidian",
+	"authorUrl": "https://github.com/samwho/hmm",
+	"isDesktopOnly": true
+}
